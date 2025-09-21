@@ -1,0 +1,260 @@
+{
+  "flood": [
+    {
+      "question": "What should you do during a flood?",
+      "options": ["Walk in flood waters", "Climb to higher ground", "Drive across moving water", "Stay in basement"],
+      "answer": "Climb to higher ground",
+      "fact": "Flood waters are dangerous; moving to higher ground is safest."
+    },
+    {
+      "question": "How much water can knock you down?",
+      "options": ["6 inches", "1 foot", "2 feet", "3 feet"],
+      "answer": "6 inches",
+      "fact": "Just 6 inches of moving water can knock you down."
+    },
+    {
+      "question": "What should you do if your car is caught in flood water?",
+      "options": ["Keep driving", "Abandon the car and seek higher ground", "Wait in the car", "Rev the engine"],
+      "answer": "Abandon the car and seek higher ground",
+      "fact": "Cars can be swept away in just 12 inches of moving water."
+    },
+    {
+      "question": "When is it safe to walk through flood water?",
+      "options": ["When it's clear", "When it's shallow", "Never", "During daylight"],
+      "answer": "Never",
+      "fact": "Flood water can hide dangerous debris, holes, and electrical hazards."
+    },
+    {
+      "question": "What should you do after a flood?",
+      "options": [
+        "Return home immediately",
+        "Wait for authorities to declare it safe",
+        "Check for gas leaks yourself",
+        "Drink tap water"
+      ],
+      "answer": "Wait for authorities to declare it safe",
+      "fact": "Post-flood areas may have contaminated water, structural damage, and other hazards."
+    },
+    {
+      "question": "How fast can flood waters move?",
+      "options": ["1-2 mph", "5-10 mph", "15-20 mph", "25+ mph"],
+      "answer": "25+ mph",
+      "fact": "Flash flood waters can move at speeds over 25 mph, faster than you can run."
+    },
+    {
+      "question": "What's the safest place during a flood?",
+      "options": ["Basement", "First floor", "Upper floors", "Garage"],
+      "answer": "Upper floors",
+      "fact": "Higher ground and upper floors provide the best protection from rising waters."
+    },
+    {
+      "question": "Should you drive through a flooded road?",
+      "options": ["Yes, if you drive slowly", "Only in a truck", "Never", "Only if it looks shallow"],
+      "answer": "Never",
+      "fact": "Turn around, don't drown! Most flood deaths occur in vehicles."
+    },
+    {
+      "question": "What should you pack in a flood emergency kit?",
+      "options": ["Food and water for 1 day", "Food and water for 3 days", "Food and water for 1 week", "Just water"],
+      "answer": "Food and water for 3 days",
+      "fact": "Emergency kits should contain supplies for at least 72 hours."
+    },
+    {
+      "question": "When do most flash floods occur?",
+      "options": ["Winter", "Spring", "Summer", "Fall"],
+      "answer": "Summer",
+      "fact": "Summer thunderstorms often produce the heavy rainfall that causes flash floods."
+    }
+  ],
+  "earthquake": [
+    {
+      "question": "What should you do during an earthquake?",
+      "options": ["Run outside immediately", "Drop, Cover, and Hold", "Stand under doorway", "Use elevator"],
+      "answer": "Drop, Cover, and Hold",
+      "fact": "Protect yourself under sturdy furniture and hold on until shaking stops."
+    },
+    {
+      "question": "Where is the safest place during an earthquake?",
+      "options": ["Doorway", "Under a desk", "Outside", "In a car"],
+      "answer": "Under a desk",
+      "fact": "Sturdy furniture like desks provide the best protection from falling objects."
+    },
+    {
+      "question": "What should you do if you're in bed during an earthquake?",
+      "options": ["Get up and run", "Stay in bed and cover your head", "Stand in doorway", "Go under the bed"],
+      "answer": "Stay in bed and cover your head",
+      "fact": "Staying in bed and protecting your head is safer than trying to move during shaking."
+    },
+    {
+      "question": "How long should you hold your position during an earthquake?",
+      "options": ["10 seconds", "30 seconds", "Until shaking stops", "1 minute"],
+      "answer": "Until shaking stops",
+      "fact": "Hold your protective position until all shaking completely stops."
+    },
+    {
+      "question": "What should you do immediately after an earthquake?",
+      "options": ["Check for injuries and hazards", "Run outside", "Turn on all lights", "Use the phone"],
+      "answer": "Check for injuries and hazards",
+      "fact": "Check yourself and others for injuries, then look for hazards like gas leaks."
+    },
+    {
+      "question": "Should you use elevators after an earthquake?",
+      "options": ["Yes, they're safe", "No, use stairs", "Only if it's working", "Only for emergencies"],
+      "answer": "No, use stairs",
+      "fact": "Elevators may be damaged and could malfunction or trap you."
+    },
+    {
+      "question": "What's the 'Triangle of Life' theory?",
+      "options": ["Correct safety method", "Outdated and dangerous", "Only for experts", "Best for children"],
+      "answer": "Outdated and dangerous",
+      "fact": "Drop, Cover, and Hold is the proven method recommended by safety experts."
+    },
+    {
+      "question": "If you're driving during an earthquake, what should you do?",
+      "options": ["Speed up", "Pull over and stop", "Keep driving normally", "Get out of the car"],
+      "answer": "Pull over and stop",
+      "fact": "Pull over away from overpasses and power lines, stay in your vehicle."
+    },
+    {
+      "question": "What should be in your earthquake emergency kit?",
+      "options": ["Just water", "Water and snacks", "3 days of supplies", "1 week of supplies"],
+      "answer": "3 days of supplies",
+      "fact": "Keep at least 72 hours worth of water, food, and emergency supplies."
+    },
+    {
+      "question": "When are aftershocks most dangerous?",
+      "options": ["Immediately after", "Hours later", "Days later", "All of the above"],
+      "answer": "All of the above",
+      "fact": "Aftershocks can occur for days, weeks, or months after the main earthquake."
+    }
+  ],
+  "lightning": [
+    {
+      "question": "Where should you shelter during a thunderstorm?",
+      "options": ["Under a tree", "Inside a car or building", "In an open field", "On a hilltop"],
+      "answer": "Inside a car or building",
+      "fact": "Cars and buildings provide better protection than standing outdoors."
+    },
+    {
+      "question": "What's the 30-30 rule for lightning?",
+      "options": [
+        "Wait 30 minutes after thunder",
+        "Seek shelter when thunder is 30 seconds after lightning",
+        "Both of the above",
+        "Neither of the above"
+      ],
+      "answer": "Both of the above",
+      "fact": "Seek shelter if thunder comes within 30 seconds of lightning, wait 30 minutes after last thunder."
+    },
+    {
+      "question": "Can lightning strike the same place twice?",
+      "options": ["No, never", "Yes, frequently", "Only tall buildings", "Only during winter"],
+      "answer": "Yes, frequently",
+      "fact": "Lightning often strikes the same place multiple times, especially tall structures."
+    },
+    {
+      "question": "What should you avoid during a thunderstorm?",
+      "options": ["Windows", "Plumbing", "Electronic devices", "All of the above"],
+      "answer": "All of the above",
+      "fact": "Lightning can travel through metal pipes, wires, and other conductive materials."
+    },
+    {
+      "question": "If caught outside during lightning, what should you do?",
+      "options": ["Lie flat", "Crouch low", "Run to trees", "Stand tall"],
+      "answer": "Crouch low",
+      "fact": "Crouch low with feet together to minimize ground contact and height."
+    },
+    {
+      "question": "How hot is a lightning bolt?",
+      "options": ["1,000°F", "10,000°F", "30,000°F", "50,000°F"],
+      "answer": "50,000°F",
+      "fact": "Lightning is about 50,000°F - five times hotter than the sun's surface."
+    },
+    {
+      "question": "What causes thunder?",
+      "options": ["Lightning heating air", "Clouds colliding", "Wind", "Rain"],
+      "answer": "Lightning heating air",
+      "fact": "Thunder is caused by lightning rapidly heating and expanding the air."
+    },
+    {
+      "question": "Should you use a landline phone during a thunderstorm?",
+      "options": ["Yes, it's safe", "No, avoid it", "Only for emergencies", "Only cordless phones"],
+      "answer": "No, avoid it",
+      "fact": "Lightning can travel through phone lines and cause injury."
+    },
+    {
+      "question": "What's the safest room during a thunderstorm?",
+      "options": ["Bathroom", "Kitchen", "Interior room", "Basement"],
+      "answer": "Interior room",
+      "fact": "Interior rooms away from windows and plumbing are safest."
+    },
+    {
+      "question": "How far can lightning travel horizontally?",
+      "options": ["1 mile", "5 miles", "10 miles", "25 miles"],
+      "answer": "10 miles",
+      "fact": "Lightning can strike up to 10 miles away from a thunderstorm."
+    }
+  ],
+  "fire": [
+    {
+      "question": "If your clothes catch fire, what should you do?",
+      "options": ["Run to the nearest exit", "Stop, Drop, and Roll", "Shout for help", "Spray water immediately"],
+      "answer": "Stop, Drop, and Roll",
+      "fact": "Stop, Drop, and Roll smothers flames and reduces burns."
+    },
+    {
+      "question": "How often should you test smoke detectors?",
+      "options": ["Monthly", "Every 6 months", "Yearly", "When they beep"],
+      "answer": "Monthly",
+      "fact": "Test smoke detectors monthly and change batteries at least once a year."
+    },
+    {
+      "question": "What's the first thing to do when you discover a fire?",
+      "options": ["Fight the fire", "Call 911", "Get everyone out", "Open windows"],
+      "answer": "Get everyone out",
+      "fact": "Life safety is the priority - evacuate first, then call for help."
+    },
+    {
+      "question": "How should you escape through smoke?",
+      "options": ["Walk upright", "Crawl low", "Run quickly", "Cover your face"],
+      "answer": "Crawl low",
+      "fact": "Smoke rises, so cleaner air is closer to the floor."
+    },
+    {
+      "question": "What should you do if a door feels hot?",
+      "options": ["Open it quickly", "Don't open it", "Open it slowly", "Break it down"],
+      "answer": "Don't open it",
+      "fact": "A hot door indicates fire on the other side - find another escape route."
+    },
+    {
+      "question": "What type of fire extinguisher is best for kitchen fires?",
+      "options": ["Water", "Class A", "Class K", "Foam"],
+      "answer": "Class K",
+      "fact": "Class K extinguishers are designed for cooking oil and grease fires."
+    },
+    {
+      "question": "Should you use water on a grease fire?",
+      "options": ["Yes, always", "No, never", "Only a little", "Only if it's small"],
+      "answer": "No, never",
+      "fact": "Water on grease fires causes dangerous splattering and spreads the fire."
+    },
+    {
+      "question": "What's the best way to prevent house fires?",
+      "options": ["Install sprinklers", "Working smoke detectors", "Fire extinguishers", "Fire blankets"],
+      "answer": "Working smoke detectors",
+      "fact": "Working smoke detectors cut the risk of dying in a home fire by half."
+    },
+    {
+      "question": "How many escape routes should every room have?",
+      "options": ["One", "Two", "Three", "As many as possible"],
+      "answer": "Two",
+      "fact": "Every room should have two ways out in case one is blocked by fire."
+    },
+    {
+      "question": "What should you do once you're safely outside?",
+      "options": ["Go back for belongings", "Stay outside and call 911", "Check on neighbors", "Try to fight the fire"],
+      "answer": "Stay outside and call 911",
+      "fact": "Never re-enter a burning building - stay outside and let firefighters handle it."
+    }
+  ]
+}
